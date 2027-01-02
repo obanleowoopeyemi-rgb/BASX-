@@ -523,7 +523,16 @@
 
       } catch (error) {
         console.error("BASX SIGNUP ERROR:", error);
-        showMessage("signupMessage", error.message, "error");
+        showMessage(
+  "signupMessage",
+  "BASX Pay error: " + (error?.message || String(error)),
+  "error"
+);
+
+document.getElementById("signupMessage").scrollIntoView({
+  behavior: "smooth",
+  block: "center"
+});
       } finally {
         setLoading("signupButton", false, "Create my account");
       }
