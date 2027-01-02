@@ -1,4 +1,3 @@
-
 const CACHE_NAME = "basx-pay-v1";
 
 const APP_FILES = [
