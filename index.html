@@ -522,6 +522,7 @@
         }
 
       } catch (error) {
+        console.error("BASX SIGNUP ERROR:", error);
         showMessage("signupMessage", error.message, "error");
       } finally {
         setLoading("signupButton", false, "Create my account");
